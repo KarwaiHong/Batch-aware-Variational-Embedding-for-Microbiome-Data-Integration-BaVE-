@@ -1,0 +1,8 @@
+BaVE — Batch-aware Variational Embedding for Microbiome Data Integration
+
+Copyright 2026 Hong Kar Wai
+
+This software is licensed under the Apache License, Version 2.0.
+
+If you use this software in academic work, please cite the associated publication
+and/or the software DOI as indicated in CITATION.cff.
