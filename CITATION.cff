@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use BaVE in your work, please cite it."
+title: "BaVE: Batch-aware Variational Embedding for microbiome batch effect correction"
+type: software
+authors:
+  - name: "BaVE Contributors"
+repository-code: "https://github.com/KarwaiHong/bave"
+license: MIT
+version: 0.1.0
+date-released: "2026-01-23"
+keywords:
+  - microbiome
+  - batch effect correction
+  - variational inference
+  - compositional data

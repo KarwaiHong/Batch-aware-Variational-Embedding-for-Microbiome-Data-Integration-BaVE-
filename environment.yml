@@ -1,0 +1,20 @@
+name: bave
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - pyyaml
+  - scikit-learn
+  - pytorch
+  - pip:
+      - typer
+      - rich
+      - pytest
+      - pytest-cov
+      - ruff
+      - mypy
+      - pre-commit

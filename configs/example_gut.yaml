@@ -1,0 +1,15 @@
+data:
+  sample_id_col: sample_id
+  batch_col: batch
+  covariate_cols: [age, bmi]
+  min_library_size: 10.0
+  feature_min_total: 50
+
+model:
+  z_bio_dim: 64
+  z_batch_dim: 16
+
+training:
+  max_epochs: 300
+  batch_size: 512
+  seed: 42
