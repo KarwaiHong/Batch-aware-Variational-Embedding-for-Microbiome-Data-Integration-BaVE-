@@ -28,11 +28,11 @@ BaVE natively integrates key host variables, including age, BMI, and antibiotic 
 
 ### 5. Embeddings as the Primary Output
 
-Rather than producing batch-corrected abundance tables, BaVE outputs batch-robust sample embeddings, making it ideal for:
-	•	**Cross-study clustering**
-	•	**Ordination and visualization**
-	•	**Phenotype prediction**
-	•	**Integration across cohorts and protocols**
+Rather than producing batch-corrected abundance tables, BaVE outputs batch-robust sample embeddings, making it ideal for 
+- **Cross-study clustering**,
+- **Ordination and visualization**,
+- **Phenotype prediction**, 
+- **Integration across cohorts and protocols**
 
 ### 6. Full Reproducibility by Design
 
@@ -135,9 +135,9 @@ bave qc --config configs/default.yaml
 ```
 
 Generates:
-	•	PCA plots colored by batch and phenotype
-	•	Depth leakage diagnostics
-	•	Batch predictability tests
+-	PCA plots colored by batch and phenotype
+-	Depth leakage diagnostics
+-	Batch predictability tests
 
 Configuration (YAML)
 
@@ -181,10 +181,10 @@ sample2 -0.87    0.31  -0.55
 ...
 ```
 These embeddings are suitable for:
-	•	clustering
-	•	ordination (PCA/UMAP)
-	•	machine learning
-	•	cross-cohort integration
+-	clustering
+-	ordination (PCA/UMAP)
+-	machine learning
+-	cross-cohort integration
 
 
 ## Installation
@@ -209,3 +209,4 @@ Maintained by:
 **Jeffrey Cheah School of Medicine and Health Sciences, Monash University Malaysia**
 
 **Email: hong.karwai@monash.edu**
+
