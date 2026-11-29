@@ -1,6 +1,26 @@
-# Batch-aware Variational Embedding (BaVE)
+# BaVE: Batch-aware Variational Embedding for Microbiome Data Integration
 
-BaVE is a deep generative framework for learning batch-invariant representations of microbiome count data to enable robust cross-study integration and batch-aware machine learning. By combining a ZINB likelihood with dual batch handling through conditioning and adversarial learning, explicit modeling of sequencing depth, and covariate-aware inference, BaVE produces batch-robust sample embeddings suitable for clustering, ordination, and predictive modeling across heterogeneous microbiome cohorts, while avoiding reliance on feature-level batch-corrected tables.
+BaVE is a microbiome-specific bioinformatics framework designed to address the fundamental statistical, biological and technical complexities of microbiome sequencing data through batch-aware variational modelling and deep learning.
+
+The framework aims to jointly account for compositionality, sparsity, zero inflation, overdispersion, high dimensionality, phylogenetic relationships, taxonomic hierarchical dependencies and technical batch effects. By learning biologically informative latent representations, BaVE seeks to minimise unwanted technical variation while preserving genuine biological heterogeneity and accounting for relevant biological covariates.
+
+Designed for both 16S rRNA amplicon sequencing and shotgun metagenomic datasets, BaVE aims to facilitate robust, scalable and reproducible microbiome data integration across heterogeneous studies, sequencing platforms and experimental conditions without requiring external spike-in controls.
+
+## Key objectives
+
+- Microbiome-specific probabilistic modelling.
+- Batch-aware variational representation learning.
+- Compositionality-aware abundance modelling.
+- Accommodation of sparsity, zero inflation and overdispersion.
+- Incorporation of phylogenetic and taxonomic hierarchical relationships.
+- Preservation of biologically meaningful variation.
+- Covariate-aware batch correction and data integration.
+- Reproducible and scalable computational analysis.
+- Compatibility with amplicon sequencing and shotgun metagenomic data.
+
+## Development status
+
+BaVE is currently under active development, with ongoing methodological refinement, implementation and benchmarking against existing microbiome data integration and batch correction approaches.
 
 ## Key Features
 
