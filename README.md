@@ -228,5 +228,5 @@ Maintained by:
 
 **Jeffrey Cheah School of Medicine and Health Sciences, Monash University Malaysia**
 
-**Email: hongkarwai@mgmail.com**
+**Email: hongkarwai@gmail.com**
 
